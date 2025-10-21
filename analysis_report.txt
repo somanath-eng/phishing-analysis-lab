@@ -1,0 +1,25 @@
+PHISHING EMAIL ANALYSIS REPORT
+===============================
+
+SAMPLE: Fake Amazon Account Suspension Notice
+DATE: $(date)
+ANALYST: somu@huskey
+
+FINDINGS:
+---------
+1. SENDER SPOOFING:
+   - From: "Amazon Security" <security@amazon.com>
+   - Return-Path: bounce-amazon-security@fake-sender-club.net
+
+2. MALICIOUS LINKS:
+   - http://fake-sender-club.net/amazon/verify.php?user=somu@huskey
+
+3. URGENT LANGUAGE:
+   - "URGENT: Account Suspension Notice"
+   - "Action Required Within 24 Hours"
+
+4. GRAMMAR ERRORS:
+   - "Our system detect" (should be "detects")
+   - "Please to click" (broken English)
+
+CONCLUSION: CONFIRMED PHISHING ATTEMPT
